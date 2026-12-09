@@ -20,5 +20,6 @@ from django.urls import include, path
 urlpatterns = [
     path('', lambda req: redirect('admin/')),
     path('minifacebook/', include('minifacebook.urls')),
+    path('demo/', include('posts.urls')),
     path('admin/', admin.site.urls),
 ]
